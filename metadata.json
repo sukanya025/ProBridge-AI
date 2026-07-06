@@ -1,0 +1,6 @@
+{
+  "name": "ProBridge AI",
+  "description": "Intelligent, multi-domain professional service orchestrator guiding users through legal, financial, corporate, government, and medical journeys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
